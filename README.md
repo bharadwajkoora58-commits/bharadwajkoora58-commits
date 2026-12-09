@@ -19,7 +19,7 @@
 ## 🛠️ Technical Skills
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,linux,git,github,jenkins,bash,docker,android" />
+  <img src="https://skillicons.dev/icons?i=python,linux,git,github,jenkins,bash,docker,android" />
 </p>
 
 ## 📌 Featured Projects
@@ -30,19 +30,15 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=bharadwajkoora58-commits&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bharadwajkoora58-commits&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bharadwajkoora58-commits&show_icons=true&theme=tokyonight" />
 </p>
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="https://github.com/bharadwajkoora58-commits">
-<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-</a>
+<p align="center">
+  <a href="https://github.com/bharadwajkoora58-commits">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ---
